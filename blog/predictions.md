@@ -39,11 +39,16 @@ layoffs: https://www.reuters.com/investigations/mark-zuckerberg-had-bold-plan-re
 
 blowback delayed, but has not cancelled. not cancelled
 
-# Frontier labs will struggle to fund training of more powerful models
+# Economics, not governments, will pace the frontier
 
 Frontier labs face a difficult paradox: their models replace human labor, if stronger models aren't necessary for collaboration with humans, the incentive to fund their training disappears. 
 
-Frontier lab's business model can be summarized: spend an ocean of money to train a model far more powerful than predecesors. Customers abandon old models for your new model. Take the money you made (+ a bunhc of investment and debt), train an even more powerful model, go back to step 1
+Frontier lab's business model can be summarized: 
+1. spend an ocean of money to train a model far more powerful than predecesors. 
+2. the new model is capable of work that predecessors couldnt do, 
+3. customers abandon the old model for the new one, spending more per token and or using more tokens than before
+4. use the revenue from the new model (+ debt and investments), go back to step onr
+model. Take the money you made (+ a bunhc of investment and debt), train an even more powerful model, go back to step 1
 repeat forever.
 
 The problem with this cycle is that customers do not need infinite intelligence. The situation is not dissimilar to memory on a laptop: if I was offered infinite memory on a laptop, I'd take it, but at some point I have what I need and won't pay more. 
