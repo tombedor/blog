@@ -39,41 +39,6 @@ layoffs: https://www.reuters.com/investigations/mark-zuckerberg-had-bold-plan-re
 
 blowback delayed, but has not cancelled. not cancelled
 
-# Economics, not governments, will pace the frontier
-
-Frontier labs face a difficult paradox: their models replace human labor, if stronger models aren't necessary for collaboration with humans, the incentive to fund their training disappears. 
-
-Frontier lab's business model can be summarized: 
-1. spend an ocean of money to train a model far more powerful than predecesors. 
-2. the new model is capable of work that predecessors couldnt do, 
-3. customers abandon the old model for the new one, spending more per token and or using more tokens than before
-4. use the revenue from the new model (+ debt and investments), go back to step onr
-model. Take the money you made (+ a bunhc of investment and debt), train an even more powerful model, go back to step 1
-repeat forever.
-
-but this cycle cannot go on forever. at some point models are intelligent enough.
-
-firms can easily onboard models to do work that humans can do. but deploying models that do work humans cannot do requires a deamatic reprganization of the company and possibly the economy.
-
-its telling that the prss around rhe latest, hnreleased models are about solving obsucre math problems and not about their improved abolity to do white collar work
-
-a fin tech has a large meed for capable programming, less so for math super geniuses.
-
-The problem with this cycle is that customers do not need infinite intelligence. The situation is not dissimilar to memory on a laptop: if I was offered infinite memory on a laptop, I'd take it, but at some point I have what I need and won't pay more. 
-
-diagram: business model cycle
-
-cycle breaks down
-
-The focus of enterprise in 2027 will not be on harnessing the new power of state of the art models. IT will be on instrumenting their AI workloads and finding places where work can be done on _weaker_ models. 
-
-The Opus generation models was an inflection point. 
-
-Of course, frontier models still sell those weaker models, but in that market they face lower revenue and stiff, rapidly improving competition from open weights models. 
-
-The economic situation of frontier labs will continue to make dire warnings of AI apocalypse difficult to believe. If funding for state of the art models from enterprise and private investment dries up, they will turn to governments for regulatory moats and/or funding to "win the AI race"
-
-perhaps the tosays 5,000 person company could be replaced by a handful of people and a super intelligent model. but that transition will take time in a reconfigured economy will be a hand
 # AI assistants will _not_ break down walled gardens
 
 Instinct, which is popular in the bay area and roughly nowhere else, had an intersting thread recently on Twitter:
