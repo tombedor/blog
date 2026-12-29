@@ -51,6 +51,14 @@ Frontier lab's business model can be summarized:
 model. Take the money you made (+ a bunhc of investment and debt), train an even more powerful model, go back to step 1
 repeat forever.
 
+but this cycle cannot go on forever. at some point models are intelligent enough.
+
+firms can easily onboard models to do work that humans can do. but deploying models that do work humans cannot do requires a deamatic reprganization of the company and possibly the economy.
+
+its telling that the prss around rhe latest, hnreleased models are about solving obsucre math problems and not about their improved abolity to do white collar work
+
+a fin tech has a large meed for capable programming, less so for math super geniuses.
+
 The problem with this cycle is that customers do not need infinite intelligence. The situation is not dissimilar to memory on a laptop: if I was offered infinite memory on a laptop, I'd take it, but at some point I have what I need and won't pay more. 
 
 The focus of enterprise in 2027 will not be on harnessing the new power of state of the art models. IT will be on instrumenting their AI workloads and finding places where work can be done on _weaker_ models. 
