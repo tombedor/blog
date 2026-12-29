@@ -69,7 +69,7 @@ Of course, frontier models still sell those weaker models, but in that market th
 
 The economic situation of frontier labs will continue to make dire warnings of AI apocalypse difficult to believe. If funding for state of the art models from enterprise and private investment dries up, they will turn to governments for regulatory moats and/or funding to "win the AI race"
 
-
+perhaps the tosays 5,000 person company could be replaced by a handful of people and a super intelligent model. but that transition will take time in a reconfigured economy will be a hand
 # AI assistants will _not_ break down walled gardens
 
 Instinct, which is popular in the bay area and roughly nowhere else, had an intersting thread recently on Twitter:
