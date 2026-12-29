@@ -61,6 +61,10 @@ a fin tech has a large meed for capable programming, less so for math super geni
 
 The problem with this cycle is that customers do not need infinite intelligence. The situation is not dissimilar to memory on a laptop: if I was offered infinite memory on a laptop, I'd take it, but at some point I have what I need and won't pay more. 
 
+diagram: business model cycle
+
+cycle breaks down
+
 The focus of enterprise in 2027 will not be on harnessing the new power of state of the art models. IT will be on instrumenting their AI workloads and finding places where work can be done on _weaker_ models. 
 
 The Opus generation models was an inflection point. 
