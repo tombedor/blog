@@ -13,6 +13,8 @@
 
 **Finding:** Fable's uptake is slower and has reversed twice. Opus's rise was mostly steady.
 
+![Line chart of token share by weeks since launch. Opus rises from 17% to 64% of Opus plus Sonnet tokens. Fable peaks at 24% of Fable plus Opus tokens in week 15 and ends at 9%.](../../static/diagrams/predictions/tier-adoption/chart.png)
+
 Higher tier's share of the two tiers' combined OpenRouter **tokens**:
 
 | Weeks since launch | Opus vs. Sonnet (Opus 4.5, 2025-11-24) | Fable vs. Opus (Fable 5, 2026-06-09) |

@@ -13,6 +13,8 @@ Source: the daily per-model token chart embedded in https://openrouter.ai/anthro
 
 Method: sum tokens by model family. Launch comparisons use 7-day windows starting on launch day. The [CSV](openrouter-claude-tier-share.csv) uses calendar weeks starting Monday, so its figures differ slightly.
 
+Chart: `static/diagrams/predictions/tier-adoption/`. It plots the launch-aligned weeks and leaves out any week with fewer than 3 days of data: Opus weeks 7-16 and Fable weeks 2-3. Opus week 17 covers 5 days and Fable week 4 covers 3 days.
+
 Limits:
 
 - No data for about 2026-01-07 to 03-17 and 06-17 to 07-03. `days_covered` marks partial weeks.
