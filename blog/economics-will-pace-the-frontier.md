@@ -6,66 +6,24 @@ image: /social-cards/economics-will-pace-the-frontier.png
 draft: true
 ---
 
-The business model of a frontier lab can be roughly summarized like so:
+The frontier AI lab business model can be roughly summarized like so:
 
-1. Spend an ocean of money to train a model far more powerful than predecesors. 
-2. The new model is capable of work that predecessors couldnt do 
+1. Spend an ocean of money to train a model far more powerful than predecesors.
+2. The new model is capable of work that predecessors couldnt do
 3. Customers abandon old models for your new one, spending more per token and/or using more tokens than before
 4. Based on this growth raise a new ocean of capital
-5. Go back to step 1.
+5. Repeat until humans are extinct.
 
-The problem is that this cycle cannot go on forever: at some point customers _run out of tasks that models can't do_. If a model can capably do a task for a company, _that company does not need a stronger model for that task_.
+But lets say you're a frontier lab selling models to a bank with 100 programmers. You releases a new model, _Really-Smart-Model_, which can do all the programming tasks the bank needs done with only 10 programmers. Great stuff!
 
-In the AI job apocalypse scenario, comapnies dispense with human employment and delegate work to models. This is bad for humans but also _terrible for frontier labs_. If models do the tasks a company needs, their demand for stronger models will be at best supervising the work of weaker models.
+Now you raise a new round and use it to train an even smarter model, _Super-Genius-Model_. It costs 2x as much as _Really-Smart-Model_, but is also 2x as intelligent. What's your pitch to the bank? "I know _Really-Smart-Model_ is doing a great job, but how would you like to have a math super genius model do the same work at 2x the price?"
+
+Your problem is that your customers _run out of tasks that models can't do_. If a model can capably do a task for a company, _that company does not need a stronger model for that task_:
 
 <!-- diagram: tasks -->
 
-Of course, frontier labs could focus on selling weaker models. But selling more efficient models is the business of _reducing their own revenue_, and they face stiff competition from open source in that market.
+evidence this is already happening: opus vs fable
 
+Frontier labs can also make money selling small, more efficient models. Anthropic and OpenAI quickly responded to the release of Jev by releasing cheaper versions of Haiku and Luna, respectively. But releasing cheaper, more efficient (ie revenue _decreasing_) models while competing with free open weights models will not maintain trillion dollar valuations.
 
-
-
-
-
- AI labs profit most when when it's customers employ a large number of token burning humans. Thus the scenario in which AI removes the need for humans is also apocalyptic for frontier labs. 
-
-The AI job apocalypse scenario is also a 
-
-Consider a company from the AI job apocalypse scenario. They've fired most of their employees, and keep around a smattering of humans. This 
-
-
-
-
-
-
-
-
-
-
-Frontier labs face a difficult paradox: their models replace human labor, if stronger models aren't necessary for collaboration with humans, the incentive to fund their training disappears. 
-
-
-
-but this cycle cannot go on forever. at some point models are intelligent enough.
-
-firms can easily onboard models to do work that humans can do. but deploying models that do work humans cannot do requires a deamatic reprganization of the company and possibly the economy.
-
-its telling that the prss around rhe latest, hnreleased models are about solving obsucre math problems and not about their improved abolity to do white collar work
-
-a fin tech has a large meed for capable programming, less so for math super geniuses.
-
-The problem with this cycle is that customers do not need infinite intelligence. The situation is not dissimilar to memory on a laptop: if I was offered infinite memory on a laptop, I'd take it, but at some point I have what I need and won't pay more. 
-
-diagram: business model cycle
-
-cycle breaks down
-
-The focus of enterprise in 2027 will not be on harnessing the new power of state of the art models. IT will be on instrumenting their AI workloads and finding places where work can be done on _weaker_ models. 
-
-The Opus generation models was an inflection point. 
-
-Of course, frontier models still sell those weaker models, but in that market they face lower revenue and stiff, rapidly improving competition from open weights models. 
-
-The economic situation of frontier labs will continue to make dire warnings of AI apocalypse difficult to believe. If funding for state of the art models from enterprise and private investment dries up, they will turn to governments for regulatory moats and/or funding to "win the AI race"
-
-perhaps the tosays 5,000 person company could be replaced by a handful of people and a super intelligent model. but that transition will take time in a reconfigured economy will be a hand
+AI taking over jobs is, of course, bad for humans, but it's also bad for frontier AI companies Those laid off employees burned used a lot of AI tokens!
