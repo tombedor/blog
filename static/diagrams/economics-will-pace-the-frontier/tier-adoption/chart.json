@@ -3,22 +3,30 @@
   "width": 560,
   "data": { "url": "./data.csv", "format": "csv" },
   "mark": "line",
-  "title": {
-    "text": "Opus Overtook Sonnet. Fable Hasn't Overtaken Opus.",
-    "subtitle": "Pricier model's % of the pair's tokens on OpenRouter. Gaps are missing data; Fable was also offline in weeks 1-4."
-  },
+  "title": "TITLE",
   "encoding": {
     "x": {
       "field": "week",
       "type": "ordinal",
       "title": "Weeks since launch",
-      "axis": { "values": [1, 5, 10, 15, 20, 25, 29] }
+      "axis": { "values": [1, 10, 20, 29] }
     },
-    "y": { "field": "share", "type": "quantitative", "scale": { "domain": [0, 100] } },
-    "color": {
+    "y": {
+      "field": "share",
+      "type": "quantitative",
+      "title": "% of pair's tokens",
+      "scale": { "domain": [0, 100] }
+    },
+    "column": {
       "field": "comparison",
       "type": "nominal",
-      "scale": { "domain": ["Opus vs. Sonnet (from Opus 4.5 launch)", "Fable vs. Opus (from Fable 5 launch)"] }
+      "sort": ["Opus vs. Sonnet", "Fable vs. Opus"]
+    },
+    "color": {
+      "field": "model",
+      "type": "nominal",
+      "legend": null,
+      "scale": { "domain": ["Opus", "Fable"] }
     }
   }
 }

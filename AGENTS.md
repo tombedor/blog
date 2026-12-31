@@ -117,6 +117,8 @@ Blog diagrams are created with Excalidraw and stored in `static/diagrams/{post-n
 
 When creating charts, use the [ExcaliCharts](https://github.com/tombedor/excalicharts) workflow by default. Author a small Vega-Lite-style `chart.json` plus `data.csv`, render it to an editable `.excalidraw` scene, then export the chart to PNG if the post needs an image. Keep the source `chart.json`, `data.csv`, and generated `.excalidraw` in the post's diagram directory so the chart can be revised later. If ExcaliCharts lacks a needed chart capability, update the local library at `../excalicharts` rather than switching to a different charting library.
 
+Do not write chart titles or subtitles. Use a placeholder title (`"title": "TITLE"`) for the author to replace, and no subtitle. Axis titles, legends, and small-multiple panel labels are fine. When a chart compares separate things that don't share an x-axis meaning (for example, two different launches), prefer small multiples (`encoding.column`) to overlaying them on one plot.
+
 Diagrams are exported to PNG using `scripts/excalidraw-export.sh`, which uses hash-based caching to skip unchanged files. The export process:
 1. Computes SHA-256 hash of each `.excalidraw` file
 2. Stores hashes in `static/diagrams/.diagram_hashes/` (gitignored)

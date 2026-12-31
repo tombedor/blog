@@ -48,6 +48,17 @@ export function sceneBounds(elements) {
   for (const el of elements) {
     if (Array.isArray(el.points) && el.points.length > 0) {
       for (const [px, py] of el.points) add(el.x + px, el.y + py);
+    } else if (el.angle) {
+      // Excalidraw rotates elements about their center.
+      const cx = el.x + el.width / 2;
+      const cy = el.y + el.height / 2;
+      const cos = Math.cos(el.angle);
+      const sin = Math.sin(el.angle);
+      for (const [dx, dy] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) {
+        const ox = (dx * el.width) / 2;
+        const oy = (dy * el.height) / 2;
+        add(cx + ox * cos - oy * sin, cy + ox * sin + oy * cos);
+      }
     } else {
       add(el.x, el.y);
       add(el.x + el.width, el.y + el.height);
