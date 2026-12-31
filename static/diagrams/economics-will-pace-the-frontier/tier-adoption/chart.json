@@ -9,7 +9,7 @@
       "field": "week",
       "type": "ordinal",
       "title": "Weeks since launch",
-      "axis": { "values": [1, 10, 20, 30, 40, 50] }
+      "axis": { "values": [1, 10, 20, 29] }
     },
     "y": { "field": "pct_of_predecessor", "type": "quantitative", "title": "% of predecessor's tokens" },
     "color": {

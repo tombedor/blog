@@ -11,7 +11,7 @@
 
 ## Adoption: Opus over Sonnet vs. Fable over Opus
 
-![Line chart of each model's tokens as a percentage of its predecessor's tokens, by weeks since launch. Opus rises from 20% of Sonnet's tokens in week 1 to over 100% by week 22 and about 214% by week 57. Fable peaks at 32% of Opus's tokens in week 15 and is at 9% in week 29.](../../static/diagrams/economics-will-pace-the-frontier/tier-adoption/chart.png)
+![Line chart of each model's tokens as a percentage of its predecessor's tokens over the first 29 weeks after launch. Opus rises from 20% of Sonnet's tokens in week 1 to over 100% by week 22 and 176% by week 29. Fable peaks at 32% of Opus's tokens in week 15 and is at 9% in week 29.](../../static/diagrams/economics-will-pace-the-frontier/tier-adoption/chart.png)
 
 Newer model's tokens as % of predecessor's tokens (chart measure):
 
@@ -31,7 +31,8 @@ Newer model's tokens as % of predecessor's tokens (chart measure):
 
 **Chart method** (used in the post): `static/diagrams/economics-will-pace-the-frontier/tier-adoption/`.
 - Opus weeks come from the weekly calendar CSV; Opus 4.5 launched on a Monday, so calendar weeks are launch-aligned. Fable weeks are launch-aligned 7-day windows from the source notes.
-- Weeks with fewer than 3 days of data are blank: Opus weeks 7-16 and 30-32, Fable weeks 2-3.
+- The chart covers weeks 1-29: Fable is 29 weeks old, and Opus week 30 has only 2 days of data. Week 57 in the table comes from the same series.
+- Weeks with fewer than 3 days of data are dropped, and the line connects across them: Opus weeks 7-16, Fable weeks 2-3.
 
 **Whole-mix chart** (alternative, not in the post): `static/diagrams/economics-will-pace-the-frontier/claude-token-mix/`.
 - Weekly share of Claude tokens by family, from the weekly CSV.

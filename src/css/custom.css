@@ -167,6 +167,9 @@ article.margin-bottom--xl {
   padding: 0.5rem;
 }
 
+/* ExcaliCharts exports (chart.png) carry their own panel and are transparent
+   outside it, so they don't need the light card. */
+[data-theme='dark'] .markdown img[src$='/chart.png'],
 [data-theme='dark'] .screenshot-carousel img,
 [data-theme='dark'] .screenshot-single img {
   background: none;

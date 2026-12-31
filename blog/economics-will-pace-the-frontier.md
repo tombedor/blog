@@ -24,7 +24,7 @@ Your problem is that your customers _run out of tasks that models can't do_. If 
 
 The slow adoption of Fable indicates this process has already begun. Fable was pitched as a huge leap in coding capability, with ["state-of-the-art on nearly all tested benchmarks...software engineering, knowledge work, vision, scientific research"](https://www.anthropic.com/news/claude-fable-5-mythos-5) But like never before, customers stuck with the old model:
 
-![Line chart of each model's OpenRouter tokens as a percentage of its predecessor's tokens, by weeks since launch. Opus rises from 20% of Sonnet's tokens in week 1 to over 100% by week 22 and about 214% by week 57. Fable peaks at 32% of Opus's tokens in week 15 and is at 9% in week 29.](/diagrams/economics-will-pace-the-frontier/tier-adoption/chart.png)
+![Line chart of each model's OpenRouter tokens as a percentage of its predecessor's tokens over the first 29 weeks after launch. Opus rises from 20% of Sonnet's tokens in week 1 to over 100% by week 22 and 176% by week 29. Fable peaks at 32% of Opus's tokens in week 15 and is at 9% in week 29.](/diagrams/economics-will-pace-the-frontier/tier-adoption/chart.png)
 
 Frontier labs can also make money selling small, more efficient models. Anthropic and OpenAI quickly responded to the release of Jev by releasing cheaper versions of Haiku and Luna, respectively. But releasing cheaper, more efficient (ie revenue _decreasing_) models while competing with free open weights models will not maintain trillion dollar valuations.
 
