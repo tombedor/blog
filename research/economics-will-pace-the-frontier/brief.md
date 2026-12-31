@@ -23,6 +23,11 @@
 - Spend tells the same story, though Fable does better: 14% → 25% → 19% of Fable + Opus spend at 1, 3 and 5 months, against 36% → 54% → 58% for Opus over Sonnet.
 - **Confounds:** Fable was suspended for about three weeks under a US export-control directive. Its price step was bigger (2x Opus 4.8, against 1.67x Sonnet 4.5). Subscription plans limit Fable use. OpenRouter skews toward individual developers.
 
+**Whole-mix chart** (used in the post): `static/diagrams/economics-will-pace-the-frontier/claude-token-mix/`.
+- Weekly share of Claude tokens by family, from the weekly CSV.
+- "Other" (≤3%) is dropped and the four families are renormalized to 100%.
+- Weeks with fewer than 3 days of data are left blank: 2026-01-05 to 03-09 and 06-15 to 06-29.
+
 **Sources:** [tier data notes](../predictions/openrouter-tier-data.md), [weekly CSV](../predictions/openrouter-claude-tier-share.csv), [chart source](../../static/diagrams/economics-will-pace-the-frontier/tier-adoption/)
 
 ---

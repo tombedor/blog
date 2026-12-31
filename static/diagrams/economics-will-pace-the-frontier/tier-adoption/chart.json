@@ -3,7 +3,7 @@
   "width": 560,
   "data": { "url": "./data.csv", "format": "csv" },
   "mark": "line",
-  "title": "TITLE",
+  "title": "Pricier model's share of the pair's tokens, by weeks since launch",
   "encoding": {
     "x": {
       "field": "week",

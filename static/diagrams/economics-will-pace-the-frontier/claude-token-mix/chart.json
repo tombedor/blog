@@ -1,0 +1,36 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 560,
+  "data": { "url": "./data.csv", "format": "csv" },
+  "mark": "area",
+  "title": "Share of Claude tokens by model family, OpenRouter",
+  "annotations": [
+    { "x": "2025-11-24", "label": "Opus 4.5" },
+    { "x": "2026-06-08", "label": "Fable 5" }
+  ],
+  "encoding": {
+    "x": {
+      "field": "week",
+      "type": "temporal",
+      "axis": {
+        "values": ["2025-10-06", "2026-04-06", "2026-10-05"],
+        "format": "%b '%y"
+      }
+    },
+    "y": {
+      "field": "share",
+      "type": "quantitative",
+      "title": "% of Claude tokens",
+      "stack": true,
+      "scale": { "domain": [0, 100] }
+    },
+    "color": {
+      "field": "model",
+      "type": "nominal",
+      "scale": {
+        "domain": ["Haiku", "Sonnet", "Opus", "Fable"],
+        "range": ["#8a8478", "#2f8f63", "#245aa4", "#cc5c27"]
+      }
+    }
+  }
+}
