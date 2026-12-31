@@ -22,7 +22,9 @@ Your problem is that your customers _run out of tasks that models can't do_. If 
 
 <!-- diagram: tasks -->
 
-evidence this is already happening: opus vs fable
+The slow adoption of Fable indicates this process has already begun. Fable was pitched as a huge leap in coding capability, with "state-of-the-art on nearly all tested benchmarks...software engineering, knowledge work, vision, scientific research" <!-- hyperlink with announcement.--> But like never before, customers stuck with the old model:
+
+<!-- chart: adoption of fable over opus vs opus vs sonnet -->
 
 Frontier labs can also make money selling small, more efficient models. Anthropic and OpenAI quickly responded to the release of Jev by releasing cheaper versions of Haiku and Luna, respectively. But releasing cheaper, more efficient (ie revenue _decreasing_) models while competing with free open weights models will not maintain trillion dollar valuations.
 
