@@ -20,12 +20,12 @@ Now you raise a new round and use it to train an even smarter model, _Super-Geni
 
 Your problem is that your customers _run out of tasks that models can't do_. If a model can capably do a task for a company, _that company does not need a stronger model for that task_:
 
-<!-- diagram: tasks -->
+![Models remove future addressable market](/diagrams/economics-will-pace-the-frontier/tasks.png)
 
-The slow adoption of Fable indicates this process has already begun. Fable was pitched as a huge leap in coding capability, with "state-of-the-art on nearly all tested benchmarks...software engineering, knowledge work, vision, scientific research" <!-- hyperlink with announcement.--> But like never before, customers stuck with the old model:
+The slow adoption of Fable indicates this process has already begun. Fable was pitched as a huge leap in coding capability, with ["state-of-the-art on nearly all tested benchmarks...software engineering, knowledge work, vision, scientific research"](https://www.anthropic.com/news/claude-fable-5-mythos-5) But like never before, customers stuck with the old model:
 
-<!-- chart: adoption of fable over opus vs opus vs sonnet -->
+![Opus overtook Sonnet. Fable hasn't overtaken Opus.](/diagrams/economics-will-pace-the-frontier/tier-adoption/chart.png)
 
 Frontier labs can also make money selling small, more efficient models. Anthropic and OpenAI quickly responded to the release of Jev by releasing cheaper versions of Haiku and Luna, respectively. But releasing cheaper, more efficient (ie revenue _decreasing_) models while competing with free open weights models will not maintain trillion dollar valuations.
 
-AI taking over jobs is, of course, bad for humans, but it's also bad for frontier AI companies Those laid off employees burned used a lot of AI tokens!
+AI taking over jobs is, of course, bad for humans, but it's also bad for frontier labs. Those laid off employees burned used a lot of AI tokens!
