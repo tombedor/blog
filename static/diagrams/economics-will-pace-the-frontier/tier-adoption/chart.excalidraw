@@ -3251,7 +3251,8 @@
   ],
   "appState": {
     "gridSize": null,
-    "viewBackgroundColor": "#ffffff"
+    "viewBackgroundColor": "#ffffff",
+    "exportBackground": false
   },
   "files": {}
 }
