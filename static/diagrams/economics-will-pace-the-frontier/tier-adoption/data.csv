@@ -1,47 +1,87 @@
-week,comparison,model,share,days_covered
-1,Opus vs. Sonnet,Opus,17.0,7
-1,Fable vs. Opus,Fable,5.7,7
-2,Opus vs. Sonnet,Opus,27.3,7
-3,Opus vs. Sonnet,Opus,28.0,7
-4,Opus vs. Sonnet,Opus,28.9,7
-4,Fable vs. Opus,Fable,7.5,3
-5,Opus vs. Sonnet,Opus,29.5,7
-5,Fable vs. Opus,Fable,7.8,7
-6,Opus vs. Sonnet,Opus,29.6,7
-6,Fable vs. Opus,Fable,10.1,7
-7,Fable vs. Opus,Fable,10.3,7
-8,Fable vs. Opus,Fable,10.0,7
-9,Fable vs. Opus,Fable,8.7,7
-10,Fable vs. Opus,Fable,6.6,7
-11,Fable vs. Opus,Fable,9.5,7
-12,Fable vs. Opus,Fable,10.1,7
-13,Fable vs. Opus,Fable,16.6,7
-14,Fable vs. Opus,Fable,22.7,7
-15,Fable vs. Opus,Fable,24.3,7
-16,Fable vs. Opus,Fable,19.2,7
-17,Opus vs. Sonnet,Opus,42.2,5
-17,Fable vs. Opus,Fable,8.3,7
-18,Opus vs. Sonnet,Opus,42.1,7
-18,Fable vs. Opus,Fable,5.2,7
-19,Opus vs. Sonnet,Opus,42.8,7
-19,Fable vs. Opus,Fable,3.8,7
-20,Opus vs. Sonnet,Opus,45.5,7
-20,Fable vs. Opus,Fable,3.7,7
-21,Opus vs. Sonnet,Opus,47.9,7
-21,Fable vs. Opus,Fable,4.6,7
-22,Opus vs. Sonnet,Opus,52.9,7
-22,Fable vs. Opus,Fable,3.3,7
-23,Opus vs. Sonnet,Opus,48.4,7
-23,Fable vs. Opus,Fable,12.1,7
-24,Opus vs. Sonnet,Opus,52.9,7
-24,Fable vs. Opus,Fable,9.7,7
-25,Opus vs. Sonnet,Opus,55.5,7
-25,Fable vs. Opus,Fable,13.3,7
-26,Opus vs. Sonnet,Opus,54.4,7
-26,Fable vs. Opus,Fable,11.4,7
-27,Opus vs. Sonnet,Opus,60.7,7
-27,Fable vs. Opus,Fable,16.3,7
-28,Opus vs. Sonnet,Opus,62.2,7
-28,Fable vs. Opus,Fable,12.3,7
-29,Opus vs. Sonnet,Opus,63.8,7
-29,Fable vs. Opus,Fable,8.6,7
+week,comparison,pct_of_predecessor,days_covered
+1,Opus as % of Sonnet,20.4,7
+1,Fable as % of Opus,6.0,7
+2,Opus as % of Sonnet,37.6,7
+2,Fable as % of Opus,,
+3,Opus as % of Sonnet,39.0,7
+3,Fable as % of Opus,,
+4,Opus as % of Sonnet,40.7,7
+4,Fable as % of Opus,8.1,3
+5,Opus as % of Sonnet,41.8,7
+5,Fable as % of Opus,8.5,7
+6,Opus as % of Sonnet,41.9,7
+6,Fable as % of Opus,11.2,7
+7,Opus as % of Sonnet,,
+7,Fable as % of Opus,11.5,7
+8,Opus as % of Sonnet,,
+8,Fable as % of Opus,11.1,7
+9,Opus as % of Sonnet,,
+9,Fable as % of Opus,9.5,7
+10,Opus as % of Sonnet,,
+10,Fable as % of Opus,7.1,7
+11,Opus as % of Sonnet,,
+11,Fable as % of Opus,10.5,7
+12,Opus as % of Sonnet,,
+12,Fable as % of Opus,11.2,7
+13,Opus as % of Sonnet,,
+13,Fable as % of Opus,19.9,7
+14,Opus as % of Sonnet,,
+14,Fable as % of Opus,29.4,7
+15,Opus as % of Sonnet,,
+15,Fable as % of Opus,32.1,7
+16,Opus as % of Sonnet,,
+16,Fable as % of Opus,23.8,7
+17,Opus as % of Sonnet,73.2,5
+17,Fable as % of Opus,9.1,7
+18,Opus as % of Sonnet,72.8,7
+18,Fable as % of Opus,5.5,7
+19,Opus as % of Sonnet,74.7,7
+19,Fable as % of Opus,4.0,7
+20,Opus as % of Sonnet,83.5,7
+20,Fable as % of Opus,3.8,7
+21,Opus as % of Sonnet,91.9,7
+21,Fable as % of Opus,4.8,7
+22,Opus as % of Sonnet,112.3,7
+22,Fable as % of Opus,3.4,7
+23,Opus as % of Sonnet,93.7,7
+23,Fable as % of Opus,13.8,7
+24,Opus as % of Sonnet,112.3,7
+24,Fable as % of Opus,10.7,7
+25,Opus as % of Sonnet,125.0,7
+25,Fable as % of Opus,15.3,7
+26,Opus as % of Sonnet,119.5,7
+26,Fable as % of Opus,12.9,7
+27,Opus as % of Sonnet,154.7,7
+27,Fable as % of Opus,19.5,7
+28,Opus as % of Sonnet,164.4,7
+28,Fable as % of Opus,14.0,7
+29,Opus as % of Sonnet,176.3,7
+29,Fable as % of Opus,9.4,7
+30,Opus as % of Sonnet,,
+31,Opus as % of Sonnet,,
+32,Opus as % of Sonnet,,
+33,Opus as % of Sonnet,222.0,7
+34,Opus as % of Sonnet,212.2,7
+35,Opus as % of Sonnet,142.7,7
+36,Opus as % of Sonnet,92.7,7
+37,Opus as % of Sonnet,117.4,7
+38,Opus as % of Sonnet,206.1,7
+39,Opus as % of Sonnet,133.2,7
+40,Opus as % of Sonnet,108.0,7
+41,Opus as % of Sonnet,92.4,7
+42,Opus as % of Sonnet,85.6,7
+43,Opus as % of Sonnet,87.4,7
+44,Opus as % of Sonnet,126.4,7
+45,Opus as % of Sonnet,152.3,7
+46,Opus as % of Sonnet,168.8,7
+47,Opus as % of Sonnet,208.6,7
+48,Opus as % of Sonnet,257.0,7
+49,Opus as % of Sonnet,195.3,7
+50,Opus as % of Sonnet,233.9,7
+51,Opus as % of Sonnet,227.2,7
+52,Opus as % of Sonnet,210.8,7
+53,Opus as % of Sonnet,214.1,7
+54,Opus as % of Sonnet,243.1,7
+55,Opus as % of Sonnet,289.8,7
+56,Opus as % of Sonnet,235.3,7
+57,Opus as % of Sonnet,214.2,7

@@ -3,30 +3,22 @@
   "width": 560,
   "data": { "url": "./data.csv", "format": "csv" },
   "mark": "line",
-  "title": "Pricier model's share of the pair's tokens, by weeks since launch",
+  "title": "Tokens as % of predecessor model's tokens, OpenRouter",
   "encoding": {
     "x": {
       "field": "week",
       "type": "ordinal",
       "title": "Weeks since launch",
-      "axis": { "values": [1, 10, 20, 29] }
+      "axis": { "values": [1, 10, 20, 30, 40, 50] }
     },
-    "y": {
-      "field": "share",
-      "type": "quantitative",
-      "title": "% of pair's tokens",
-      "scale": { "domain": [0, 100] }
-    },
-    "column": {
+    "y": { "field": "pct_of_predecessor", "type": "quantitative", "title": "% of predecessor's tokens" },
+    "color": {
       "field": "comparison",
       "type": "nominal",
-      "sort": ["Opus vs. Sonnet", "Fable vs. Opus"]
-    },
-    "color": {
-      "field": "model",
-      "type": "nominal",
-      "legend": null,
-      "scale": { "domain": ["Opus", "Fable"] }
+      "scale": {
+        "domain": ["Opus as % of Sonnet", "Fable as % of Opus"],
+        "range": ["#245aa4", "#cc5c27"]
+      }
     }
   }
 }

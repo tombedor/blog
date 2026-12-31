@@ -11,19 +11,29 @@
 
 ## Adoption: Opus over Sonnet vs. Fable over Opus
 
-![Line chart of token share by weeks since launch. Opus rises from 17% to 64% of Opus plus Sonnet tokens. Fable peaks at 24% of Fable plus Opus tokens in week 15 and ends at 9%.](../../static/diagrams/economics-will-pace-the-frontier/tier-adoption/chart.png)
+![Line chart of each model's tokens as a percentage of its predecessor's tokens, by weeks since launch. Opus rises from 20% of Sonnet's tokens in week 1 to over 100% by week 22 and about 214% by week 57. Fable peaks at 32% of Opus's tokens in week 15 and is at 9% in week 29.](../../static/diagrams/economics-will-pace-the-frontier/tier-adoption/chart.png)
 
-| Weeks since launch | Opus share of Opus + Sonnet | Fable share of Fable + Opus |
+Newer model's tokens as % of predecessor's tokens (chart measure):
+
+| Weeks since launch | Opus as % of Sonnet | Fable as % of Opus |
 |---|---|---|
-| 1 | 17% | 6% (suspended on day 4) |
-| 5 | 30% | 8% |
-| 20 | 46% | 4% |
-| 29 | 64% | 9% |
+| 1 | 20% | 6% (suspended on day 4) |
+| 5 | 42% | 8% |
+| 20 | 84% | 4% |
+| 29 | 176% | 9% |
+| 57 | 214% | n/a |
+
+- Opus first passed Sonnet in week 22 and peaked at 290% in week 55. Fable's peak is 32%, in week 15.
+- Same data as a share of the pair: Opus 17% → 64% by week 29; Fable 6% → 9%.
 
 - Spend tells the same story, though Fable does better: 14% → 25% → 19% of Fable + Opus spend at 1, 3 and 5 months, against 36% → 54% → 58% for Opus over Sonnet.
 - **Confounds:** Fable was suspended for about three weeks under a US export-control directive. Its price step was bigger (2x Opus 4.8, against 1.67x Sonnet 4.5). Subscription plans limit Fable use. OpenRouter skews toward individual developers.
 
-**Whole-mix chart** (used in the post): `static/diagrams/economics-will-pace-the-frontier/claude-token-mix/`.
+**Chart method** (used in the post): `static/diagrams/economics-will-pace-the-frontier/tier-adoption/`.
+- Opus weeks come from the weekly calendar CSV; Opus 4.5 launched on a Monday, so calendar weeks are launch-aligned. Fable weeks are launch-aligned 7-day windows from the source notes.
+- Weeks with fewer than 3 days of data are blank: Opus weeks 7-16 and 30-32, Fable weeks 2-3.
+
+**Whole-mix chart** (alternative, not in the post): `static/diagrams/economics-will-pace-the-frontier/claude-token-mix/`.
 - Weekly share of Claude tokens by family, from the weekly CSV.
 - "Other" (≤3%) is dropped and the four families are renormalized to 100%.
 - Weeks with fewer than 3 days of data are left blank: 2026-01-05 to 03-09 and 06-15 to 06-29.
