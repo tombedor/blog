@@ -1,0 +1,24 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "width": 560,
+  "data": { "url": "./data.csv", "format": "csv" },
+  "mark": "line",
+  "title": "Tokens as % of predecessor model's tokens, OpenRouter",
+  "encoding": {
+    "x": {
+      "field": "week",
+      "type": "ordinal",
+      "title": "Weeks since launch",
+      "axis": { "values": [1, 10, 20, 29] }
+    },
+    "y": { "field": "pct_of_predecessor", "type": "quantitative", "title": "% of predecessor's tokens" },
+    "color": {
+      "field": "comparison",
+      "type": "nominal",
+      "scale": {
+        "domain": ["Opus as % of Sonnet", "Fable as % of Opus"],
+        "range": ["#245aa4", "#cc5c27"]
+      }
+    }
+  }
+}
