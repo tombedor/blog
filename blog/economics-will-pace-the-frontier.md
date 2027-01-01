@@ -34,6 +34,6 @@ If the market for higher intelligence market dries up, frontier labs can make mo
 
 But releasing cheaper, more efficient (i.e., revenue-_decreasing_) models while competing with free open-weight models will not maintain trillion-dollar valuations, nor will it supply the oceans of funding needed to train ever more powerful models.
 
-Growing enterprise revenue (real and projected) is fast evaporating as a driver for funding ever more powerful models. It's unclear what, if anything, replaces it.
+Real and projected growing enterprise revenue is fast evaporating as a driver for funding ever more powerful models. It's unclear what, if anything, replaces it.
 
 [^1]: Data from [OpenRouter](https://openrouter.ai/anthropic)

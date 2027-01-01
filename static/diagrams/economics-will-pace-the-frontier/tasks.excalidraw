@@ -426,7 +426,7 @@
       "height": 41.77734375,
       "angle": 0,
       "strokeColor": "#1e1e1e",
-      "backgroundColor": "#ffec99",
+      "backgroundColor": "#b2f2bb",
       "fillStyle": "solid",
       "strokeWidth": 2,
       "strokeStyle": "solid",
@@ -439,11 +439,11 @@
         "type": 3
       },
       "seed": 1824234023,
-      "version": 688,
-      "versionNonce": 1052324485,
+      "version": 689,
+      "versionNonce": 30852901,
       "isDeleted": false,
       "boundElements": [],
-      "updated": 1798762151505,
+      "updated": 1798773731828,
       "link": null,
       "locked": false
     },
