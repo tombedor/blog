@@ -20,13 +20,13 @@ Next you train an even smarter model, _Super-Genius-Model_. It costs 2x as much 
 
 {/* truncate */}
 
-Maybe the bank could do all its work with only 25 programmers rather than 50, but returns diminish: at some point, work done by good-enough models and more humans is more cost-efficient than smarter models guided by fewer humans.
+Maybe the bank could do all its work with only 25 programmers rather than 50, but returns diminish: at some point, work done by good-enough models and more humans is more cost-efficient than work done by smarter models guided by fewer humans.
 
 The problem for frontier labs is that their customers _run out of tasks that models can't do_. If a model can capably do a task for a company, _that company does not need a stronger model for that task_:
 
 ![Models remove future addressable market](/diagrams/economics-will-pace-the-frontier/tasks.png)
 
-The slow adoption of Fable indicates this process has already begun. When Opus was released, customers steadily shifted to it from Sonnet[^1]. Opus could do things Sonnet couldn't, so customers bought more Opus tokens than they had Sonnet tokens, even though Opus tokens are more expensive.
+The slow adoption of Fable indicates this saturation has already begun. When Opus was released, customers steadily shifted to it from Sonnet[^1]. Opus could do things Sonnet couldn't, so customers bought more Opus tokens than Sonnet tokens, even though Opus tokens are more expensive.
 
 Fable is _better_ at coding than Opus—it easily beats Opus on SWE benchmarks. Even so, customers have largely declined to upgrade:
 
