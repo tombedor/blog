@@ -20,7 +20,7 @@ Next you train an even smarter model, _Super-Genius-Model_. It costs 2x as much 
 
 {/* truncate */}
 
-Maybe the bank could do all its work with only 25 employees rather than 50, but returns diminsh: at some point, work done by good-enough models and more humans is more cost-efficient than smarter models guided by fewer humans.
+Maybe the bank could do all its work with only 25 programmers rather than 50, but returns diminish: at some point, work done by good-enough models and more humans is more cost-efficient than smarter models guided by fewer humans.
 
 The problem for frontier labs is that their customers _run out of tasks that models can't do_. If a model can capably do a task for a company, _that company does not need a stronger model for that task_:
 
@@ -32,7 +32,7 @@ Fable is _better_ at coding than Opus—it easily beats Opus on SWE benchmarks. 
 
 ![Line chart of each model's OpenRouter tokens as a percentage of its predecessor's tokens over the first 29 weeks after launch. Opus rises from 20% of Sonnet's tokens in week 1 to over 100% by week 22 and 176% by week 29. Fable peaks at 32% of Opus's tokens in week 15 and is at 9% in week 29.](/diagrams/economics-will-pace-the-frontier/tier-adoption/chart.png)
 
-If the market for higher intelligence models dries up, frontier labs can make money selling small, more efficient models. Anthropic and OpenAI quickly responded to the release of [Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev) by releasing cheaper versions of Haiku and Luna, respectively.
+If the market for higher-intelligence models dries up, frontier labs can make money selling small, more efficient models. Anthropic and OpenAI quickly responded to the release of [Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev) by releasing cheaper versions of Haiku and Luna, respectively.
 
 But releasing cheaper, more efficient (i.e., revenue-_decreasing_) models while competing with free open-weight models will not maintain trillion-dollar valuations, nor will it supply the oceans of funding needed to train ever more powerful models.
 
