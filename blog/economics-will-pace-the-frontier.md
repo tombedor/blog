@@ -1,6 +1,6 @@
 ---
 title: Economics Will Pace the Frontier
-date: 2026-12-29
+date: 2027-01-01
 authors: [tom]
 image: /social-cards/economics-will-pace-the-frontier.png
 ---
