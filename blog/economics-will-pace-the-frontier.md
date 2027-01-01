@@ -6,7 +6,7 @@ image: /social-cards/economics-will-pace-the-frontier.png
 draft: true
 ---
 
-At a high level, the business model of a frontier AI lab is:
+The business model of a frontier AI lab is roughly:
 
 1. Spend an ocean of money to train a model far more powerful than predecessors.
 2. The new model can do work that predecessors couldn't.
