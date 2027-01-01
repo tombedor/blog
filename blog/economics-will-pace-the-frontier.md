@@ -3,7 +3,6 @@ title: Economics Will Pace the Frontier
 date: 2026-12-29
 authors: [tom]
 image: /social-cards/economics-will-pace-the-frontier.png
-draft: true
 ---
 
 The business model of a frontier AI lab is roughly:
