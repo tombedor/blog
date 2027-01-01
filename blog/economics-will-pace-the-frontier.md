@@ -34,7 +34,7 @@ Fable is _better_ at coding than Opus—it easily beats Opus on SWE benchmarks. 
 
 If the market for higher-intelligence models dries up, frontier labs can make money selling small, more efficient models. Anthropic and OpenAI quickly responded to the release of [Jev](https://typesafe.ai/blog/introducing-system-one-models-and-jev) by releasing cheaper versions of Haiku and Luna, respectively.
 
-But releasing cheaper, more efficient (i.e., revenue-_decreasing_) models while competing with free open-weight models will not maintain trillion-dollar valuations, nor will it supply the oceans of funding needed to train ever more powerful models.
+But releasing cheaper (i.e., revenue-_decreasing_) models while competing with free open-weight models will not maintain trillion-dollar valuations, nor will it supply the oceans of funding needed to train ever more powerful models.
 
 Enterprise revenue growth (realized and projected) is fast evaporating as a driver for frontier lab funding. It's unclear what, if anything, replaces it.
 
