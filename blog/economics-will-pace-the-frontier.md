@@ -6,10 +6,10 @@ image: /social-cards/economics-will-pace-the-frontier.png
 draft: true
 ---
 
-The frontier AI lab business model can be roughly summarized like so:
+At a high level, the business model of a frontier AI lab is:
 
 1. Spend an ocean of money to train a model far more powerful than predecessors.
-2. The new model is capable of work that predecessors couldn't do.
+2. The new model can do work that predecessors couldn't do.
 3. Customers abandon old models for your new one, spending more per token and/or using more tokens than before.
 4. Based on this growth, raise a new ocean of capital.
 5. Repeat until humans are extinct.
@@ -18,13 +18,13 @@ But let's say you're a frontier lab selling models to a bank with 100 programmer
 
 Next you train an even smarter model, _Super-Genius-Model_. It costs 2x as much as _Really-Smart-Model_, but is also 2x as intelligent. What's your pitch to the bank? "I know _Really-Smart-Model_ is doing a great job, but how would you like to have a math super genius model do the same work at 2x the price?"
 
-Maybe the bank could do all its work with only 25 employees, but there are diminishing returns. At some point, human employees with good enough models are more cost-efficient.
+Maybe the bank could do all its work with only 25 employees, but there are diminishing returns: At some point, work done by good enough and more humans is more cost-efficient than super genius models guided by fewer humans.
 
 The problem for frontier labs is that their customers _run out of tasks that models can't do_. If a model can capably do a task for a company, _that company does not need a stronger model for that task_:
 
 ![Models remove future addressable market](/diagrams/economics-will-pace-the-frontier/tasks.png)
 
-The slow adoption of Fable indicates this process has already begun. When Opus was released, users steadily abandoned Sonnet for it[^1]. Opus could do things Sonnet couldn't, so customers bought more Opus tokens than they had Sonnet tokens, even though Opus tokens are more expensive.
+The slow adoption of Fable indicates this process has already begun. When Opus was released, customers steadily abandoned Sonnet for it[^1]. Opus could do things Sonnet couldn't, so customers bought more Opus tokens than they had Sonnet tokens, even though Opus tokens are more expensive.
 
 Fable is _better_ at coding than Opus—it easily beats Opus on SWE benchmarks. Even so, customers have largely declined to upgrade:
 
