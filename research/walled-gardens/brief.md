@@ -19,14 +19,22 @@
 | 2007 | OpenSocial | Write once, run on any social network | Facebook never joined; folded into W3C in 2014 |
 | 2006–10 | XMPP federation | Chat across providers | Google dropped federation (2013); Facebook dropped XMPP (2014) |
 | 2006–12 | Open web APIs | Mashups on top of platform data | Twitter capped third-party clients at 100k users (2012) |
-| 2016 | Assistant actions | The assistant uses every service for you | Google shut Conversational Actions, June 2023 |
+| 2015–16 | Alexa skills / Assistant actions | The assistant uses every service for you | Google shut Conversational Actions, June 2023 |
 | 2023 | ChatGPT plugins | "Eyes and ears" for models; Expedia, Instacart, KAYAK at launch | About 1,000 plugins; wound down March 2024 |
 | 2024 | MCP | "USB-C port for AI applications" | Ongoing |
 
-**Pull quotes:**
-- "The UDDI protocol is the building block that will enable businesses to quickly, easily and dynamically find and transact with one another." (uddi.org, c. 2001)
-- "…an environment where software agents roaming from page to page can readily carry out sophisticated tasks for users." (Berners-Lee et al., *Scientific American*, 2001)
-- "It provides a universal, open standard for connecting AI systems with data sources, replacing fragmented integrations with a single protocol." (Anthropic, MCP launch, 2024)
+**Optimism of the time (one pull quote per era):**
+- **UDDI, c. 2001:** "The UDDI protocol is the building block that will enable businesses to quickly, easily and dynamically find and transact with one another." (uddi.org)
+- **Semantic Web, 2001:** "…an environment where software agents roaming from page to page can readily carry out sophisticated tasks for users." (Berners-Lee et al., *Scientific American*)
+- **Hailstorm, 2001:** "We believe this innovation will take individual empowerment to a new level, create unprecedented opportunity for the industry and trigger a renewed wave of excitement about the Internet." (Bill Gates). The release promised to save people "from acting as the integration point between all the technologies in their life."
+- **Open web APIs, 2005:** "Think syndication, not coordination." (Tim O'Reilly, "What Is Web 2.0"). His example mashup, housingmaps.com, combined Craigslist listings with Google Maps.
+- **XMPP federation, 2006:** "You can now talk to millions of users around the world all with a single account on the service provider of your choice." (Google, "Open federation for Google Talk")
+- **OpenSocial, 2007:** "OpenSocial allows developers to write an application once that will run anywhere that supports the OpenSocial APIs." (Google)
+- **Alexa Skills Kit, 2015:** "We can't wait to see what developers are going to invent with this technology." (Greg Hart, Amazon)
+- **ChatGPT plugins, 2023:** "We expect that open standards will emerge to unify the ways in which applications expose an AI-facing interface." (OpenAI)
+- **MCP, 2024:** "It provides a universal, open standard for connecting AI systems with data sources, replacing fragmented integrations with a single protocol." (Anthropic)
+
+**Recurring framing:** OpenSocial (2007) and MCP (2024) diagnose the same problem. OpenSocial said developers had to integrate with "ten or fifteen" social networks; MCP said "every new data source requires its own custom implementation." Expedia was a launch partner for both Hailstorm (2001) and ChatGPT plugins (2023).
 
 **Sources:** [source notes](interop-promises.md)
 
