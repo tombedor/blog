@@ -8,6 +8,7 @@
     "check:social-cards": "node scripts/generate-social-cards.mjs --check",
     "lint:diagrams": "node scripts/lint-diagrams.mjs",
     "generate:social-cards": "node scripts/generate-social-cards.mjs",
+    "find:hn-threads": "node scripts/find-hn-threads.mjs",
     "prestart": "npm run generate:social-cards",
     "start": "docusaurus start",
     "prebuild": "npm run generate:social-cards",

@@ -5,6 +5,7 @@ import type {WrapperProps} from '@docusaurus/types';
 import {useBlogPost} from '@docusaurus/plugin-content-blog/client';
 import NewsletterSignup from '@site/src/components/NewsletterSignup';
 import MorePosts from '@site/src/components/MorePosts';
+import HackerNewsLink from '@site/src/components/HackerNewsLink';
 
 type Props = WrapperProps<typeof FooterType>;
 
@@ -17,6 +18,7 @@ export default function FooterWrapper(props: Props): React.JSX.Element {
     <>
       {isBlogPostPage && (
         <>
+          <HackerNewsLink permalink={metadata.permalink} />
           <MorePosts currentPermalink={metadata.permalink} />
           <div style={{
             marginTop: '2rem',

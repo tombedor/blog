@@ -138,6 +138,7 @@ See the `Justfile` for common development and deployment commands:
 - `just deploy` - Verify social cards, run the test suite, then deploy to GitHub Pages
 - `just dual-publish` - Sync blog posts to Elroy project
 - `just export-diagrams` - Export all excalidraw diagrams to PNG (with caching)
+- `just find-hn-threads` - Refresh `src/data/hackerNewsThreads.json`, which drives the "Discussion on Hacker News" link under posts (most-commented thread per post; threads with no comments are skipped)
 - `just lint-diagrams` - Flag diagrams whose text renders below 12px on a phone (error) or whose scene is wider than 600 (warning). Not yet part of `just deploy`; existing diagrams fail.
 - `just lint-diagrams` - Flag diagrams whose text renders below 12px on a phone (error) or whose scene is wider than 600 (warning). Not yet part of `just deploy`; existing diagrams fail.
 - `just screenshots` - Build, serve, and screenshot every page (desktop + mobile) to `screenshots/` for design review

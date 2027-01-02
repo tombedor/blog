@@ -149,6 +149,10 @@ preview-draft slug HOST="" PORT="22" USER="root" DEST_PATH="/opt/analytics/blog-
 dual-publish:
 	npm run dual-publish
 
+# Refresh the Hacker News discussion links shown under posts
+find-hn-threads:
+	npm run find:hn-threads
+
 # Export all excalidraw diagrams to PNG
 export-diagrams:
 	./scripts/excalidraw-export.sh -r static/diagrams
