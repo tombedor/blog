@@ -1,10 +1,12 @@
 ---
-title: walled-gardens
+title: AI assistants won't break down walled gardens
 date: 2027-01-01
 authors: [tom]
 image: /social-cards/walled-gardens.png
 draft: true
 ---
+
+
 
 Instinct released an Amazon integration, and users were underwhelmed:
 
