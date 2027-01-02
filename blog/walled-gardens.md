@@ -20,3 +20,7 @@ chargebacks
 points in shopping journey through website where amazon makes money through store but not through agent shopping
 
 some pressure does cause companies to open up access: plaid for banks, google's dreadful cli
+
+google and apple
+
+
