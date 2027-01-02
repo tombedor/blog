@@ -16,6 +16,8 @@ There wasn't much to it though - for all questions it merely pointed out where t
 
 All in all, the new itegration is a game changer for those unaware Amazon has a website, but not very useful for the rest of us
 
+contrast with founder talking about margins: 10% margins vs a store that _won't even let you see their prices_
+
 
 chargebacks
 
