@@ -21,7 +21,8 @@ services:
 
   # Umami Analytics
   umami:
-    image: ghcr.io/umami-software/umami@sha256:28f263fe06f79ebffa5a6a6e9bd33b7a278e9342a88e0bdac812416c9f9e4361
+    # Umami 3.6.0
+    image: ghcr.io/umami-software/umami@sha256:6c97d5c762d554d881027383a507fe1de3817be51d918b8247beac4ad64c6eb6
     container_name: umami
     restart: unless-stopped
     environment:

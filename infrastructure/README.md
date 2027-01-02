@@ -151,12 +151,17 @@ docker-compose restart
 
 ### Update Services
 
-```bash
-ssh root@<droplet-ip>
-cd /opt/analytics
-docker-compose pull
-docker-compose up -d
-```
+Images in `docker/docker-compose.yml` are pinned by digest, so `docker compose pull` never fetches a newer version. To upgrade a service:
+
+1. Back up first; migrations usually can't be reversed:
+   ```bash
+   ssh root@<droplet-ip> 'docker exec postgres pg_dump -U postgres -Fc umami' > backups/umami_$(date +%Y%m%d).dump
+   ```
+   (`backups/` is gitignored.)
+2. Look up the new tag's digest and replace the pinned digest in `docker/docker-compose.yml`.
+3. Run `just update`, then check `just logs-service <service>` and `just status`.
+
+To roll back, restore the backup and the previous digest.
 
 ### Backup Database
 

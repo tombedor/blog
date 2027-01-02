@@ -29,6 +29,10 @@ infrastructure/terraform/terraform.tfvars
 infrastructure/terraform/*.auto.tfvars
 infrastructure/docker/.env
 
+# Database backups
+infrastructure/backups/
+infrastructure/backup_*.sql
+
 # Diagram hash cache (for excalidraw export)
 static/diagrams/.diagram_hashes/
 

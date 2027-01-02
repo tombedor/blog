@@ -67,7 +67,8 @@ status:
 restart:
 	@ssh root@{{host}} 'cd /opt/analytics && docker compose restart'
 
-# Update services to latest versions
+# Deploy docker-compose.yml and the Caddyfile, then restart changed services.
+# Images are pinned by digest: to upgrade a service, change its digest first.
 update:
 	@scp docker/docker-compose.yml root@{{host}}:/opt/analytics/docker-compose.yml
 	@ssh root@{{host}} 'mkdir -p /opt/analytics/caddy'
@@ -123,7 +124,7 @@ help:
 	@echo "  just logs           - View all service logs"
 	@echo "  just logs-service SERVICE - View specific service logs"
 	@echo "  just restart        - Restart all services"
-	@echo "  just update         - Update services to latest versions"
+	@echo "  just update         - Deploy compose/Caddy config (images pinned by digest)"
 	@echo "  just backup         - Backup PostgreSQL database"
 	@echo "  just migrate-postgres-volume --preflight - Validate a mounted block volume"
 	@echo "  just migrate-postgres-volume - Run the interactive PostgreSQL migration"
